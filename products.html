@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | AuraGlow</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">AuraGlow</a>
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="header-right">
+            <div class="header-icons">
+                <div class="cart-icon-container">
+                    <a href="#" class="cart-icon" onclick="event.preventDefault(); openCart();">
+                        <i class='bx bx-shopping-bag'></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+            <div class='bx bx-menu' id="menu-icon"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="products-hero">
+            <h1>Our Skincare Collection</h1>
+            <p>Discover our premium range of ethically sourced, natural skincare solutions.</p>
+        </section>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="gentle_cleanser.png" alt="Gentle Cleanser">
+                </div>
+                <div class="product-info">
+                    <h3>Gentle Foam Cleanser</h3>
+                    <p class="description">A soothing wash for sensitive skin. Gently removes impurities without
+                        stripping natural oils.</p>
+                    <p class="price">₦15,000</p>
+                    <button class="add-to-cart-btn" data-product-id="product-1">
+                        <span><i class='bx bx-cart-add'></i> Add to Cart</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="glow_serum.png" alt="Vitamin C Serum">
+                </div>
+                <div class="product-info">
+                    <h3>Glow Serum</h3>
+                    <p class="description">Brighten your skin with Vitamin C. Reduces dark spots and boosts natural
+                        radiance.</p>
+                    <p class="price">₦25,000</p>
+                    <button class="add-to-cart-btn" data-product-id="product-2">
+                        <span><i class='bx bx-cart-add'></i> Add to Cart</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="moisturizing_cream.png" alt="Hydrating Moisturizer">
+                </div>
+                <div class="product-info">
+                    <h3>Hydrating Moisturizer</h3>
+                    <p class="description">Deeply nourishes and locks in moisture for a plump, healthy-looking
+                        complexion.</p>
+                    <p class="price">₦45,500</p>
+                    <button class="add-to-cart-btn" data-product-id="product-3">
+                        <span><i class='bx bx-cart-add'></i> Add to Cart</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="balancing_toner.png" alt="Balancing Toner">
+                </div>
+                <div class="product-info">
+                    <h3>Balancing Toner</h3>
+                    <p class="description">Refresh and prep your skin with botanical extracts to balance pH levels.</p>
+                    <p class="price">₦20,000</p>
+                    <button class="add-to-cart-btn" data-product-id="product-4">
+                        <span><i class='bx bx-cart-add'></i> Add to Cart</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="sunscreen.png" alt="Daily Sunscreen">
+                </div>
+                <div class="product-info">
+                    <h3>Daily Sunscreen SPF 50</h3>
+                    <p class="description">Lightweight protection against UV rays, leaving a matte, non-greasy finish.
+                    </p>
+                    <p class="price">₦35,000</p>
+                    <button class="add-to-cart-btn" data-product-id="product-5">
+                        <span><i class='bx bx-cart-add'></i> Add to Cart</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="moisturizing_cream.png" alt="Night Repair">
+                </div>
+                <div class="product-info">
+                    <h3>Advanced Night Repair</h3>
+                    <p class="description">Intense overnight treatment to rejuvenate and restore skin texture.</p>
+                    <p class="price">₦35,000</p>
+                    <button class="add-to-cart-btn" data-product-id="product-6">
+                        <span><i class='bx bx-cart-add'></i> Add to Cart</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button class="close-btn" onclick="closeCart()">✕</button>
+            </div>
+            <div class="cart-content"></div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">AuraGlow</div>
+            <p>&copy; 2026 AuraGlow Skincare. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

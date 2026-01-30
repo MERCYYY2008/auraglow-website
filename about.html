@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AuraGlow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">AuraGlow</a>
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="header-right">
+            <div class="header-icons">
+                <div class="cart-icon-container">
+                    <a href="#" class="cart-icon" onclick="event.preventDefault(); openCart();">
+                        <i class='bx bx-shopping-bag'></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+            <div class='bx bx-menu' id="menu-icon"></div>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- Hero Section -->
+        <section class="about-hero">
+            <h1>Our Story</h1>
+            <p>Crafting natural beauty solutions with passion and purpose</p>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="about-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Mission</h2>
+                    <p>At AuraGlow, we believe that healthy, radiant skin is a reflection of self-care, confidence, and
+                        inner beauty. Founded by passionate skincare enthusiasts, our mission is to create products that
+                        combine nature's finest ingredients with innovative science to deliver effective, gentle, and
+                        nourishing solutions for every skin type.</p>
+                    <ul class="mission-list">
+                        <li><i class='bx bx-check-double'></i> Premium quality ingredients</li>
+                        <li><i class='bx bx-leaf'></i> Sustainable & eco-friendly</li>
+                        <li><i class='bx bx-heart'></i> Cruelty-free and transparent</li>
+                        <li><i class='bx bx-star'></i> Affordable luxury skincare</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="balancing_toner.png" alt="Natural Skincare"
+                        style="width: 100%; border-radius: 12px; box-shadow: var(--shadow);">
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section">
+            <h2>Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon"><i class='bx bx-diamond'></i></div>
+                    <h3>Quality</h3>
+                    <p>We never compromise on quality. Every product undergoes rigorous testing to ensure effectiveness
+                        and safety.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class='bx bx-world'></i></div>
+                    <h3>Sustainability</h3>
+                    <p>We're committed to protecting our planet through eco-friendly packaging and sustainable sourcing
+                        practices.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class='bx bx-heart'></i></div>
+                    <h3>Inclusivity</h3>
+                    <p>Beauty has no boundaries. Our products are formulated for all skin types and backgrounds.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class='bx bx-shield-quarter'></i></div>
+                    <h3>Integrity</h3>
+                    <p>We believe in transparency and honest communication with our customers about what goes into our
+                        products.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey Section -->
+        <section class="about-section about-section-alt">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="hero_main.png" alt="Our Journey"
+                        style="width: 100%; border-radius: 12px; box-shadow: var(--shadow); height: 350px; object-fit: cover;">
+                </div>
+                <div class="about-text">
+                    <h2>Our Journey</h2>
+                    <p>AuraGlow started as a small passion project in 2024, born from a desire to revolutionize the
+                        skincare industry. What began as homemade formulations in a kitchen has evolved into a brand
+                        trusted by thousands of customers who share our commitment to natural, effective skincare.</p>
+                    <p>Today, we continue to innovate, listening to our community and constantly developing new products
+                        that address evolving skincare needs. Every purchase supports our mission to make premium
+                        skincare accessible to everyone.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Commitment Section -->
+        <section class="commitment-section">
+            <h2>Our Commitment to You</h2>
+            <div class="commitment-cards">
+                <div class="commit-card">
+                    <h3>100% Natural Ingredients</h3>
+                    <p>No harsh chemicals, no sulfates, no parabens. Just pure, natural goodness.</p>
+                </div>
+                <div class="commit-card">
+                    <h3>Dermatologist Tested</h3>
+                    <p>Every product is tested for safety and efficacy with real skin types.</p>
+                </div>
+                <div class="commit-card">
+                    <h3>Money-Back Guarantee</h3>
+                    <p>Not satisfied? We'll refund your money, no questions asked.</p>
+                </div>
+                <div class="commit-card">
+                    <h3>24/7 Customer Support</h3>
+                    <p>We're here to help. Reach out anytime with questions or feedback.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer style="text-align: center; padding: 2rem; color: var(--muted); background: #f5f0ea; margin-top: 4rem;">
+        <p>&copy; 2026 AuraGlow Skincare. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+
+</html>

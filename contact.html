@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AuraGlow</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">AuraGlow</a>
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="header-right">
+            <div class="header-icons">
+                <div class="cart-icon-container">
+                    <a href="#" class="cart-icon" onclick="event.preventDefault(); openCart();">
+                        <i class='bx bx-shopping-bag'></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+            <div class='bx bx-menu' id="menu-icon"></div>
+        </div>
+    </header>
+
+    <main class="contact-main">
+        <section class="contact-hero">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+        </section>
+        <div class="contact-container">
+            <div class="contact-info-section">
+                <div class="info-card">
+                    <div class="info-icon"><i class='bx bx-envelope'></i></div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:ifeoluwa.adebeshin@gmail.com">ifeoluwa.adebeshin@gmail.com</a></p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon"><i class='bx bx-phone'></i></div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+2348140257244">+234 814 025 7244</a></p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon"><i class='bx bx-time-five'></i></div>
+                    <h3>Business Hours</h3>
+                    <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 4:00 PM</p>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <h2>Send us a Message</h2>
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Tell us more about your inquiry..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h4>What are your shipping policies?</h4>
+                    <p>We offer nationwide shipping within 3-5 business days. Orders placed before 2 PM are processed
+                        the same day.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Do you offer returns?</h4>
+                    <p>Yes! We offer 30-day returns on unused products. Contact us for a return label.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Are your products vegan?</h4>
+                    <p>Most of our products are vegan. Check individual product descriptions for details.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>How can I track my order?</h4>
+                    <p>You'll receive a tracking number via email once your order ships. Use it to monitor delivery
+                        status.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button class="close-btn" onclick="closeCart()">✕</button>
+            </div>
+            <div class="cart-content"></div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">AuraGlow</div>
+            <p>&copy; 2026 AuraGlow Skincare. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        (function () {
+            emailjs.init("e9lARd0ripzivDi2W");
+        })();
+
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalText = btn.textContent;
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
+
+            emailjs.sendForm("service_wcxmdwa", "template_lmrdu1g", this)
+                .then(function () {
+                    alert("Message sent successfully ✅");
+                    document.getElementById("contactForm").reset();
+                }, function (error) {
+                    console.error("FAILED...", error);
+                    alert("Message failed ❌ Try again.");
+                })
+                .finally(() => {
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                });
+        });
+    </script>
+</body>
+
+</html>

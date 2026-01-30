@@ -1,3 +1,4 @@
+
 ## AURAGLOW
 AuraGlow is a skincare website designed to showcase products and provide basic information to users.
 
@@ -34,26 +35,27 @@ AuraGlow is a skincare website designed to showcase products and provide basic i
 - Internet connection (for fonts and email service)
 
 ### Option 1: Direct (Fastest)
-``bash
+```bash
 # Just open the file
 1. Double-click index.html
 2. Browse the website!
+```
 
-## Option 2: Local Server (Recommended)
-``bash
+### Option 2: Local Server (Recommended)
+```bash
 # Using Python 3
 python -m http.server 8000
 
 # Using Node.js
 npx http-server
-``
-Then visit: **http://localhost:8000**
+```
+Then visit: **`http://localhost:8000`**
 
 ---
 
 ## 📁 Project Structure
 
-``
+```
 IFT PROJECT 2/
 ├── index.html           # Home page with hero section
 ├── products.html        # Product catalog & shopping cart
@@ -68,8 +70,9 @@ IFT PROJECT 2/
     ├── gentle_cleanser.png
     ├── glow_serum.png
     └── ...
+```
 
-
+---
 
 ## 💻 Tech Stack
 
@@ -127,9 +130,12 @@ Get in touch:
 - FAQ section
 - Business hours
 
+---
+
 ## 🛒 Shopping Cart System
 
 ### How It Works
+```
 1. Click "Add to Cart" on any product
 2. View cart by clicking the shopping bag icon
 3. Adjust quantities with +/- buttons
@@ -137,6 +143,7 @@ Get in touch:
 5. Click "Proceed to Checkout"
 6. Enter delivery details
 7. Place your order!
+```
 
 ### Features
 - **Persistent**: Cart saves even after closing the browser
